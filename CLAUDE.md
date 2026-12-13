@@ -37,10 +37,22 @@ Details: `readme-design`, `svg-design`.
 - Headline, used identically everywhere: **Software & Data Engineer** · Jakarta, Indonesia.
 - Positioning: data engineering and automation, full-stack web/mobile, applied AI; research background in computer vision.
 - Tone: professional, concise, factual, first person. Emoji sparingly and consistently.
-- Visual identity is original. Palette and typography are decided in the design phase and recorded here as tokens; until then, don't invent one ad hoc.
+- Visual identity is original ("Midnight Plum"). Use only the tokens below; propose additions here before using a new colour.
 - Never reuse another person's identity, copy, banner composition, palette or artwork — including the design reference repo.
 
-<!-- Brand tokens (fill in during design phase): primary / accent / dark bg / light bg / text / font stack -->
+| Token | Value | Use |
+| --- | --- | --- |
+| `bg` | `#1C1A2E` | Banner background, badge background |
+| `surface` | `#2A2640` | Panels, borders, node fills |
+| `text` | `#F4F1FA` | Headline text (15.2:1 on `bg`) |
+| `muted` | `#B4ADC9` | Secondary text (7.9:1) |
+| `primary` | `#A78BFA` | Subtitle, lane lines, highlights (6.2:1) |
+| `accent` | `#FBBF24` | One small focal element per asset (10.2:1) |
+| `font-sans` | `'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif` | Headlines, body |
+| `font-mono` | `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` | Role line, technical detail |
+
+- Motif: a data-pipeline graph (nodes and edges) in `primary`, flowing into a single `accent` node.
+- Badges: `bg` background with each technology's official logo colour.
 
 ## Content accuracy
 

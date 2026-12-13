@@ -35,6 +35,7 @@ Stripped or unusable: `<style>`, `<script>`, `<iframe>`, inline `<svg>`, `style=
 
 - Static shields.io: `https://img.shields.io/badge/<Label>-<bgHex>?style=<style>&amp;logo=<slug>&amp;logoColor=<hex>`. In the label, space → `_`, `-` → `--`, `_` → `__`.
 - One `style` and one background colour per badge group; brand colour goes in `logoColor`. Background must come from the brand tokens in CLAUDE.md.
+- If a logo's official colour is below 3:1 contrast against the badge background, use the `text` token for `logoColor` instead.
 - Verify every `logo` slug on simpleicons.org. If a slug is missing, omit the logo or request a custom badge from `svg-design`, matched in height and typography.
 - `alt` = technology name. Only technologies approved by `profile-content` (CV-backed).
 - Group badges by category; keep the total around 25 or fewer.
@@ -63,7 +64,7 @@ Stripped or unusable: `<style>`, `<script>`, `<iframe>`, inline `<svg>`, `style=
 - [ ] After push, check on github.com in light, dark and a narrow window (local previews differ from GitHub).
 
 ```sh
-grep -nE '<(style|script|iframe)|style=|class=' README.md
+grep -nE '<(style|script|iframe)|[[:space:]](style|class)=' README.md
 grep -oE '<img[^>]*>' README.md | grep -v 'alt='
 grep -oE '\./assets/[^")]+' README.md | while read -r p; do [ -f "$p" ] || echo "missing: $p"; done
 grep -n '<!--' README.md

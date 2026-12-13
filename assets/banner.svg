@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Astika Istiningrum — Software &amp; Data Engineer</title>
+  <desc id="banner-desc">Dark plum banner with the name Astika Istiningrum, the role Software &amp; Data Engineer and the location Jakarta, Indonesia, beside a data-pipeline graph whose violet nodes flow into a single amber node.</desc>
+  <style>
+    .banner-flow { display: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .banner-flow { display: inline; animation: banner-flow 1.6s linear infinite; }
+    }
+    @keyframes banner-flow { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+  </style>
+  <defs>
+    <pattern id="banner-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.5" fill="#B4ADC9" fill-opacity="0.16"/>
+    </pattern>
+    <linearGradient id="banner-fade-grad" x1="760" y1="0" x2="1080" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="banner-fade">
+      <rect x="760" y="0" width="520" height="320" fill="url(#banner-fade-grad)"/>
+    </mask>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="318" rx="24" fill="#1C1A2E" stroke="#A78BFA" stroke-opacity="0.3" stroke-width="2"/>
+  <rect x="760" y="2" width="517" height="316" fill="url(#banner-dots)" mask="url(#banner-fade)"/>
+
+  <g stroke="#A78BFA" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round">
+    <path d="M910 90 C960 90 960 120 1010 120"/>
+    <path d="M910 170 C960 170 960 120 1010 120"/>
+    <path d="M910 170 C960 170 960 220 1010 220"/>
+    <path d="M910 250 C960 250 960 220 1010 220"/>
+    <path d="M1010 120 C1055 120 1055 170 1100 170"/>
+    <path d="M1010 220 C1055 220 1055 170 1100 170"/>
+    <path d="M1100 170 H1195"/>
+  </g>
+  <g class="banner-flow" stroke="#A78BFA" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 20">
+    <path d="M910 90 C960 90 960 120 1010 120"/>
+    <path d="M910 170 C960 170 960 120 1010 120"/>
+    <path d="M910 170 C960 170 960 220 1010 220"/>
+    <path d="M910 250 C960 250 960 220 1010 220"/>
+    <path d="M1010 120 C1055 120 1055 170 1100 170"/>
+    <path d="M1010 220 C1055 220 1055 170 1100 170"/>
+    <path d="M1100 170 H1195"/>
+  </g>
+
+  <g fill="#2A2640" stroke="#A78BFA" stroke-width="3">
+    <circle cx="910" cy="90" r="13"/>
+    <circle cx="910" cy="170" r="13"/>
+    <circle cx="910" cy="250" r="13"/>
+    <circle cx="1010" cy="120" r="13"/>
+    <circle cx="1010" cy="220" r="13"/>
+    <circle cx="1100" cy="170" r="15"/>
+  </g>
+  <circle cx="1195" cy="170" r="30" stroke="#FBBF24" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="1195" cy="170" r="18" fill="#FBBF24"/>
+
+  <text x="80" y="152" fill="#F4F1FA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="68" font-weight="700">Astika Istiningrum</text>
+  <text x="82" y="210" fill="#A78BFA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="32">Software &amp; Data Engineer</text>
+  <text x="82" y="256" fill="#B4ADC9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="28">Jakarta, Indonesia</text>
+</svg>
