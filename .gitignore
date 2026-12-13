@@ -1,0 +1,36 @@
+# Claude Code — personal/local settings (project skills and CLAUDE.md ARE committed)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*secret*
+
+# Reference material safeguard: CVs and source documents stay outside this repo.
+# Add an explicit `!path` exception if a document must ever be published.
+*.pdf
+*.doc
+*.docx
+references/
+
+# Local previews and scratch output
+preview/
+tmp/
+*.tmp
+*.bak
+*.log
+*.orig
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
