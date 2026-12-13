@@ -53,6 +53,9 @@ Details: `readme-design`, `svg-design`.
 
 - Motif: a data-pipeline graph (nodes and edges) in `primary`, flowing into a single `accent` node.
 - Badges: `bg` background with each technology's official logo colour.
+- Contribution snake (generated, `output` branch), empty cell → highest level, then snake:
+  - dark: `#2A2640`, `#4C3F7A`, `#6D5BB5`, `#8B74E0`, `#A78BFA`; snake `#FBBF24`
+  - light: `#EDE9F6`, `#D4C8F7`, `#B9A4F5`, `#9B7EEB`, `#7C5CD6`; snake `#D97706`
 
 ## Content accuracy
 

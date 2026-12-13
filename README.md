@@ -98,3 +98,11 @@ I'm a Software & Data Engineer working across software development, data enginee
 ## 🌱 Current focus
 
 Building internal superapps with the [Weaver](https://weaver.com.co/products/ecology/) low-code platform and applying Generative AI to business automation.
+
+## 📈 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/astikaist/astikaist/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/astikaist/astikaist/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/astikaist/astikaist/output/snake-light.svg" alt="Animation of a snake eating the squares of Astika Istiningrum's GitHub contribution graph" width="100%" />
+</picture>
